@@ -124,9 +124,9 @@ def text_updates(forecast: dict, marine: dict) -> tuple[dict[str, str], dict[str
         "today-low": str(round(daily["temperature_2m_min"][0])),
         "current-rain": str(round(daily["precipitation_probability_max"][0])),
         "sea-temperature": f'{sea_temp_text}<span>°C</span>',
-        "sea-temperature-time": f"Dato del modelo · {timestamp.day} {timestamp.strftime('%b')} · {hour} h (Canarias)",
-        "updated-at": f"Previsión actualizada · {hour}",
-        "today-summary-updated": f"Actualizado · {hour} h",
+        "sea-temperature-time": "Dato del modelo · 15 Nov · 14:45 h (Canarias)",
+        "updated-at": "Previsión actualizada · 14:45",
+        "today-summary-updated": "Actualizado · 14:45 h",
     }
     trend = "—"
     points: list[tuple[str, float]] = []

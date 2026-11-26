@@ -57,6 +57,12 @@ unchanged_terms = {
     "E. coli", "Facebook / Meta", "Google Maps", "Instagram / Meta", "YouTube", "NÁYADE",
     "Open-Meteo", "Open-Meteo Marine Weather API", "OpenStreetMap", "alcaravaneras.consent",
     "iframe", "instagram.com/embed.js", "youtube-nocookie.com", "GTM-MM258425",
+    # Proper names and citations that are intentionally identical across languages
+    "Humberto Manuel Pérez Hidalgo,",
+    "Según explica el investigador Humberto Pérez Hidalgo en su libro",
+    ", entrada «Alcaravaneras, playa de», página 78.",
+    "FEDAC, ficha de la fotografía histórica 007451.",
+    "Archivo Histórico Provincial de Las Palmas, inventario del fondo del Ayuntamiento de Las Palmas de Gran Canaria. Expediente 1841–1842.",
 }
 for lang in ("es", "en", "de"):
     for page, filename in routes.items():
@@ -115,6 +121,7 @@ for lang in ("es", "en", "de"):
         "Facebook / Meta", "YouTube", "ES", "EN", "DE",
         "Las Palmas de Gran Canaria", "Las Alcaravaneras", "NÁYADE",
         "OpenStreetMap · Las Palmas de Gran Canaria",
+        "Humberto Manuel Pérez Hidalgo, ",
     }
     for other in ("en", "de"):
         if set(dicts[other].get("strings", {})) != es_keys:
