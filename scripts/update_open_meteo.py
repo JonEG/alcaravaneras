@@ -5,9 +5,11 @@ from __future__ import annotations
 
 import json
 import re
+import time
 from datetime import datetime, timezone
 from html import escape
 from pathlib import Path
+from urllib.error import URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
@@ -55,16 +57,26 @@ WMO = {
 DIRECTIONS = ["N", "NNE", "NE", "ENE", "E", "ESE", "SE", "SSE", "S", "SSO", "SO", "OSO", "O", "ONO", "NO", "NNO"]
 
 
-def fetch_json(host: str, params: dict[str, object]) -> dict:
+def fetch_json(host: str, params: dict[str, object], *, retries: int = 3, backoff: float = 10.0) -> dict:
     request = Request(
         f"https://{host}/v1/{'forecast' if host.startswith('api.') else 'marine'}?{urlencode(params)}",
         headers={"Accept": "application/json", "User-Agent": "Alcaravaneras static data updater (https://www.alcaravaneras.com)"},
     )
-    with urlopen(request, timeout=45) as response:
-        payload = json.load(response)
-    if not isinstance(payload, dict) or not isinstance(payload.get("current"), dict):
-        raise RuntimeError(f"Unexpected response from {host}")
-    return payload
+    last_error: Exception | None = None
+    for attempt in range(1, retries + 1):
+        try:
+            with urlopen(request, timeout=45) as response:
+                payload = json.load(response)
+            if not isinstance(payload, dict) or not isinstance(payload.get("current"), dict):
+                raise RuntimeError(f"Unexpected response from {host}")
+            return payload
+        except (URLError, OSError, TimeoutError) as exc:
+            last_error = exc
+            if attempt < retries:
+                wait = backoff * attempt
+                print(f"[attempt {attempt}/{retries}] {host} failed ({exc}), retrying in {wait:.0f}s…")
+                time.sleep(wait)
+    raise RuntimeError(f"All {retries} attempts to {host} failed") from last_error
 
 
 def direction(degrees: float) -> str:
