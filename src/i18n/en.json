@@ -554,7 +554,18 @@
     "Accesos PMR": "PRM access",
     "Instalación deportiva": "Sports facility",
     "Consulta las canchas de baloncesto, fútbol sala y voleibol, el horario habitual, el acceso libre y cómo llegar en transporte público.": "Check the basketball, futsal, and volleyball courts, regular hours, free access, and public transport connections.",
-    "Ver pistas deportivas →": "View sports courts →"
+    "Ver pistas deportivas →": "View sports courts →",
+    "Ubicación de las tres pistas en el mapa": "Location of the three courts on the map",
+    "De sur a norte (de abajo hacia arriba en el mapa), las tres canchas son voleibol, baloncesto y fútbol sala. Pulsa cada zona para ver sus detalles.": "From south to north (bottom to top on the map), the three courts are volleyball, basketball, and futsal. Select any court to view its details.",
+    "Leyenda y filtros de las pistas": "Court legend and filters",
+    "Pistas en el mapa": "Courts on the map",
+    "Ordenadas de norte a sur dentro del recinto.": "Listed from north to south within the venue.",
+    "Fútbol sala (norte · arriba)": "Futsal / soccer (north · top)",
+    "Baloncesto (centro)": "Basketball (middle)",
+    "Voleibol (sur · abajo)": "Volleyball (south · bottom)",
+    "Mapa interactivo de las Pistas Deportivas Doctor José Alsó en OpenStreetMap": "Interactive OpenStreetMap of the Doctor José Alsó Sports Courts",
+    "Las siluetas de las tres pistas proceden de OpenStreetMap y se muestran centradas en el recinto de las Pistas Deportivas Doctor José Alsó.": "The three court outlines come from OpenStreetMap and are centered on the Doctor José Alsó Sports Courts venue.",
+    "Abrir ubicación en OpenStreetMap ↗": "Open location in OpenStreetMap ↗"
   },
   "runtime": {
     "common.today": "Today",
@@ -688,7 +699,14 @@
     "quality.sampleUnsuitable": "Unsuitable for bathing",
     "water.temperatureChart": "Seven-day hourly sea-surface temperature forecast",
     "weather.hourlyTitle": "{day} · hourly outlook",
-    "crumb.sportsCourts": "Doctor José Alsó Sports Courts"
+    "crumb.sportsCourts": "Doctor José Alsó Sports Courts",
+    "sportsMap.category": "Doctor José Alsó Sports Courts",
+    "sportsMap.volleyballTitle": "Volleyball court (south · bottom)",
+    "sportsMap.volleyballDesc": "9 × 18 m (approx. total area 18 × 21 m), equipped with net posts.",
+    "sportsMap.basketballTitle": "Basketball court (middle)",
+    "sportsMap.basketballDesc": "26.13 × 14.12 m (approx. total area 29.15 × 16 m), with hoops and benches.",
+    "sportsMap.soccerTitle": "Futsal / soccer pitch (north · top)",
+    "sportsMap.soccerDesc": "50.10 × 20.5 m (approx. total area 50.55 × 22.10 m), equipped with goals."
   },
   "seo": {
     "index.html": {
