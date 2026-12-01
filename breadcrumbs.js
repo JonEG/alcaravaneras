@@ -10,6 +10,7 @@
     "servicios.html": { es: "/servicios.html", en: "/en/services.html", de: "/de/service.html" },
     "accesibilidad-playa.html": { es: "/accesibilidad-playa.html", en: "/en/beach-accessibility.html", de: "/de/barrierefreiheit.html" },
     "socorrismo.html": { es: "/socorrismo.html", en: "/en/lifeguards.html", de: "/de/rettungsschwimmer.html" },
+    "pistas-deportivas-doctor-jose-also.html": { es: "/pistas-deportivas-doctor-jose-also.html", en: "/en/doctor-jose-also-sports-courts.html", de: "/de/sportplaetze-doctor-jose-also.html" },
     "tiempo.html": { es: "/tiempo.html", en: "/en/weather.html", de: "/de/wetter.html" },
     "viento.html": { es: "/viento.html", en: "/en/wind.html", de: "/de/wind.html" },
     "mareas.html": { es: "/mareas.html", en: "/en/tides.html", de: "/de/gezeiten.html" },
@@ -34,6 +35,11 @@
       { label: "crumb.home", path: "index.html" },
       { label: "crumb.services", path: "servicios.html" },
       { label: "crumb.lifeguards", path: "socorrismo.html" },
+    ],
+    "sports-courts": [
+      { label: "crumb.home", path: "index.html" },
+      { label: "crumb.services", path: "servicios.html" },
+      { label: "crumb.sportsCourts", path: "pistas-deportivas-doctor-jose-also.html" },
     ],
     weather: [
       { label: "crumb.home", path: "index.html" },
