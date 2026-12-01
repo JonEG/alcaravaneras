@@ -16,6 +16,7 @@
     "mareas.html": { es: "/mareas.html", en: "/en/tides.html", de: "/de/gezeiten.html" },
     "temperatura-agua.html": { es: "/temperatura-agua.html", en: "/en/water-temperature.html", de: "/de/wassertemperatur.html" },
     "calidad-agua.html": { es: "/calidad-agua.html", en: "/en/water-quality.html", de: "/de/wasserqualitaet.html" },
+    "webcam.html": { es: "/webcam.html", en: "/en/live-webcam.html", de: "/de/live-webcam.html" },
   };
   const routes = {
     beach: [
@@ -65,6 +66,11 @@
       { label: "crumb.home", path: "index.html" },
       { label: "crumb.conditions", structured: false },
       { label: "crumb.waterQuality", path: "calidad-agua.html" },
+    ],
+    webcam: [
+      { label: "crumb.home", path: "index.html" },
+      { label: "crumb.conditions", structured: false },
+      { label: "crumb.webcam", path: "webcam.html" },
     ],
   };
 

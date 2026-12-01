@@ -6,6 +6,7 @@
     "mareas.html": {"en": "tides.html", "de": "gezeiten.html"},
     "temperatura-agua.html": {"en": "water-temperature.html", "de": "wassertemperatur.html"},
     "calidad-agua.html": {"en": "water-quality.html", "de": "wasserqualitaet.html"},
+    "webcam.html": {"en": "live-webcam.html", "de": "live-webcam.html"},
     "playa.html": {"en": "beach.html", "de": "strand.html"},
     "servicios.html": {"en": "services.html", "de": "service.html"},
     "accesibilidad-playa.html": {"en": "beach-accessibility.html", "de": "barrierefreiheit.html"},

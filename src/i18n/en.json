@@ -565,7 +565,19 @@
     "Voleibol (sur · abajo)": "Volleyball (south · bottom)",
     "Mapa interactivo de las Pistas Deportivas Doctor José Alsó en OpenStreetMap": "Interactive OpenStreetMap of the Doctor José Alsó Sports Courts",
     "Las siluetas de las tres pistas proceden de OpenStreetMap y se muestran centradas en el recinto de las Pistas Deportivas Doctor José Alsó.": "The three court outlines come from OpenStreetMap and are centered on the Doctor José Alsó Sports Courts venue.",
-    "Abrir ubicación en OpenStreetMap ↗": "Open location in OpenStreetMap ↗"
+    "Abrir ubicación en OpenStreetMap ↗": "Open location in OpenStreetMap ↗",
+    "Webcam en directo": "Live webcam",
+    "En directo · Las Palmas de Gran Canaria": "Live · Las Palmas de Gran Canaria",
+    "Ver webcam en directo ↓": "Watch live webcam ↓",
+    "Imagen en tiempo real": "Real-time view",
+    ", el": ", the",
+    "viento": "wind",
+    "y las": "and the",
+    "Webcam en directo: Avenida Marítima y Puerto de la Luz": "Live webcam: Avenida Marítima & Puerto de la Luz",
+    "Webcam en directo de la Avenida Marítima y el Puerto de la Luz en YouTube": "Live webcam of the Avenida Marítima and Puerto de la Luz on YouTube",
+    "Esta cámara no está situada en la misma playa, sino en sus proximidades, mostrando la Avenida Marítima y el Puerto de la Luz en Las Palmas de Gran Canaria en tiempo real para hacerse una idea del tiempo y el estado del mar.": "This camera is not right on the beach, but close to it—showing the Avenida Marítima and Puerto de la Luz in Las Palmas de Gran Canaria in real time so you can get an idea of the weather and sea conditions.",
+    "Retransmisión en directo de la Avenida Marítima y el Puerto de la Luz mediante YouTube, una vista cercana a la playa útil para comprobar el tiempo y las condiciones del mar.": "Live stream of the Avenida Marítima and Puerto de la Luz via YouTube—a nearby view to check the weather and sea conditions.",
+    "La cámara no apunta directamente a la arena de Las Alcaravaneras, sino a una zona próxima (Avenida Marítima y Puerto de la Luz) útil como referencia visual del tiempo y el mar. Se reproduce desde YouTube en modo de privacidad mejorada y su disponibilidad depende de la emisión externa.": "The camera does not point directly at the sand of Las Alcaravaneras, but at a nearby area (Avenida Marítima and Puerto de la Luz) as a visual reference for weather and sea conditions. It plays from YouTube in privacy-enhanced mode and its availability depends on the external broadcast."
   },
   "runtime": {
     "common.today": "Today",
@@ -706,7 +718,8 @@
     "sportsMap.basketballTitle": "Basketball court (middle)",
     "sportsMap.basketballDesc": "26.13 × 14.12 m (approx. total area 29.15 × 16 m), with hoops and benches.",
     "sportsMap.soccerTitle": "Futsal / soccer pitch (north · top)",
-    "sportsMap.soccerDesc": "50.10 × 20.5 m (approx. total area 50.55 × 22.10 m), equipped with goals."
+    "sportsMap.soccerDesc": "50.10 × 20.5 m (approx. total area 50.55 × 22.10 m), equipped with goals.",
+    "crumb.webcam": "Live webcam"
   },
   "seo": {
     "index.html": {
@@ -760,6 +773,10 @@
     "pistas-deportivas-doctor-jose-also.html": {
       "title": "Doctor José Alsó Sports Courts at Las Alcaravaneras | Gran Canaria",
       "description": "Information on the Doctor José Alsó Sports Courts at Las Alcaravaneras beach: courts, regular hours, free access, and public transport."
+    },
+    "webcam.html": {
+      "title": "Live Webcam: Avenida Marítima and Puerto de la Luz | Las Alcaravaneras",
+      "description": "Live webcam of the Avenida Marítima and Puerto de la Luz in Las Palmas de Gran Canaria in real time."
     }
   },
   "structured": {
