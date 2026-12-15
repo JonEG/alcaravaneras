@@ -17,6 +17,7 @@
     "temperatura-agua.html": { es: "/temperatura-agua.html", en: "/en/water-temperature.html", de: "/de/wassertemperatur.html" },
     "calidad-agua.html": { es: "/calidad-agua.html", en: "/en/water-quality.html", de: "/de/wasserqualitaet.html" },
     "webcam.html": { es: "/webcam.html", en: "/en/live-webcam.html", de: "/de/live-webcam.html" },
+    "preguntas-frecuentes.html": { es: "/preguntas-frecuentes.html", en: "/en/faq.html", de: "/de/haeufige-fragen.html" },
   };
   const routes = {
     beach: [
@@ -71,6 +72,10 @@
       { label: "crumb.home", path: "index.html" },
       { label: "crumb.conditions", structured: false },
       { label: "crumb.webcam", path: "webcam.html" },
+    ],
+    faq: [
+      { label: "crumb.home", path: "index.html" },
+      { label: "crumb.faq", path: "preguntas-frecuentes.html" },
     ],
   };
 
