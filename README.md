@@ -12,7 +12,7 @@ Information and forecasts for **www.alcaravaneras.com**, built with static HTML,
 - `playa.html`: beach information, the consent-gated video and Instagram embeds, and the map.
 - `calidad-agua.html`, `servicios.html`, `accesibilidad-playa.html`, and `socorrismo.html`: bathing-water results, facilities, accessibility, and lifeguard information.
 - `politica-de-cookies.html`: privacy and cookie information in each published language.
-- `404.html`: the branded error page GitHub Pages serves for missing URLs. It is `noindex`, stays out of `sitemap.xml`, and links to the home page in each language.
+- `404.html`: the branded error page GitHub Pages serves for missing URLs. It is `noindex` and stays out of `sitemap.xml`. `js/not-found.js` reads the requested path and renders the page in Spanish, English, or German — menu labels, consent text and internal links included — when the URL starts with `/en/` or `/de/`.
 
 Topical pages share `styles.css`. Spanish routes stay at their current URLs; English routes are under `/en/` and German routes under `/de/`. All language versions share the existing live weather, wind, tide, bathing-water, video, Instagram, map and privacy-consent logic.
 
